@@ -1,0 +1,36 @@
+<!--
+SPDX-FileCopyrightText: 2026 Coop IT Easy SC
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<odoo>
+    <record id="action_report_fsm_order_partner" model="ir.actions.report">
+        <field name="name">Service Order Partner</field>
+        <field name="model">fsm.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field
+            name="report_name"
+        >accompagner_custom_fsm_order_report.report_fsm_order_partner</field>
+        <field
+            name="report_file"
+        >accompagner_custom_fsm_order_report.report_fsm_order_partner</field>
+        <field name="print_report_name">'Service Order - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="fieldservice.model_fsm_order" />
+    </record>
+    <record id="action_report_fsm_order_volunteer" model="ir.actions.report">
+        <field name="name">Service Order Volunteer</field>
+        <field name="model">fsm.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field
+            name="report_name"
+        >accompagner_custom_fsm_order_report.report_fsm_order_volunteer</field>
+        <field
+            name="report_file"
+        >accompagner_custom_fsm_order_report.report_fsm_order_volunteer</field>
+        <field name="print_report_name">'Service Order - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="fieldservice.model_fsm_order" />
+    </record>
+    <record id="fieldservice.action_report_fsm_order" model="ir.actions.report">
+        <field name="binding_model_id" eval="False" />
+    </record>
+</odoo>
