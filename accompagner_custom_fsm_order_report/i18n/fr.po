@@ -1,0 +1,62 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* accompagner_custom_fsm_order_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2025-12-02 15:42+0000\n"
+"Last-Translator: Simon Hick <simon.hick@coopiteasy.be>\n"
+"Language-Team: none\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. module: accompagner_custom_fsm_order_report
+#: model:ir.actions.report,print_report_name:accompagner_custom_fsm_order_report.action_report_fsm_order_partner
+#: model:ir.actions.report,print_report_name:accompagner_custom_fsm_order_report.action_report_fsm_order_volunteer
+msgid "'Service Order - %s' % (object.name)"
+msgstr "'Commande de service - %s' % (object.name)"
+
+#. module: accompagner_custom_fsm_order_report
+#: model_terms:ir.ui.view,arch_db:accompagner_custom_fsm_order_report.report_fsm_order_document_accompagner_base
+msgid "<strong>Beneficiary:</strong>"
+msgstr "<strong>Bénéficiaire:</strong>"
+
+#. module: accompagner_custom_fsm_order_report
+#: model_terms:ir.ui.view,arch_db:accompagner_custom_fsm_order_report.report_fsm_order_document_accompagner_base
+msgid "<strong>Location:</strong>"
+msgstr "<strong>Localisation:</strong>"
+
+#. module: accompagner_custom_fsm_order_report
+#: model_terms:ir.ui.view,arch_db:accompagner_custom_fsm_order_report.report_fsm_order_document_accompagner_base
+msgid "<strong>Scheduled Duration</strong>"
+msgstr "<strong>Durée prévue</strong>"
+
+#. module: accompagner_custom_fsm_order_report
+#: model:ir.model,name:accompagner_custom_fsm_order_report.model_fsm_order
+msgid "Field Service Order"
+msgstr "Commande de service sur site"
+
+#. module: accompagner_custom_fsm_order_report
+#: model_terms:ir.ui.view,arch_db:accompagner_custom_fsm_order_report.report_fsm_order_document_volunteer
+msgid "Location Directions"
+msgstr "Indications sur l'emplacement"
+
+#. module: accompagner_custom_fsm_order_report
+#: model:ir.actions.report,name:accompagner_custom_fsm_order_report.action_report_fsm_order_partner
+msgid "Service Order Partner"
+msgstr "Document partenaire"
+
+#. module: accompagner_custom_fsm_order_report
+#: model:ir.actions.report,name:accompagner_custom_fsm_order_report.action_report_fsm_order_volunteer
+msgid "Service Order Volunteer"
+msgstr "Document bénévole"
+
+#. module: accompagner_custom_fsm_order_report
+#: model_terms:ir.ui.view,arch_db:accompagner_custom_fsm_order_report.report_fsm_order_document_accompagner_base
+msgid "h"
+msgstr ""

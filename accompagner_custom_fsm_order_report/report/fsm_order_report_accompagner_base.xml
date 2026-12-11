@@ -1,0 +1,41 @@
+<!--
+SPDX-FileCopyrightText: 2026 Coop IT Easy SC
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<odoo>
+    <template
+        id="report_fsm_order_document_accompagner_base"
+        inherit_id="fieldservice.report_fsm_order_document"
+        primary="True"
+    >
+        <xpath expr="//t[@t-set='address']" position="attributes">
+            <attribute name="t-if">False</attribute>
+        </xpath>
+        <xpath expr="//h2" position="after">
+            <div id="beneficiary">
+                <strong>Beneficiary:</strong>
+                <span t-field="doc.social_beneficiary_partner_id" />
+            </div>
+            <div id="location_address">
+                <strong>Location:</strong>
+                <span
+                    t-field="doc.location_id.partner_id"
+                    t-options="{&quot;widget&quot;: &quot;contact&quot;, &quot;fields&quot;: [&quot;address&quot;, &quot;name&quot;, &quot;phone&quot;, &quot;email&quot;]}"
+                />
+            </div>
+        </xpath>
+        <xpath expr="//div[@t-if='doc.stage_id']/.." position="attributes">
+            <attribute name="t-if">True</attribute>
+        </xpath>
+        <xpath expr="//div[@t-if='doc.stage_id']" position="after">
+            <div t-if="doc.scheduled_duration" id="scheduled_duration">
+                <strong>Scheduled Duration</strong>
+                <span t-field="doc.scheduled_duration" />h
+            </div>
+        </xpath>
+        <xpath expr="//h3" position="before">
+            <br />
+        </xpath>
+    </template>
+</odoo>
